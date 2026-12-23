@@ -1,1 +1,17 @@
-
+{
+  "format_version": 2,
+  "header": {
+    "name": "LM ULtimate Bedrock",
+    "description": "Add-on desenvolvido pr LM", 
+    "uuid": "c1afe890-7670-4a23-9b36-93eb8509e099",
+    "version": [1, 0, 0],
+    "min_enine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "date",
+      "uuid": "2664ab97-acab-42cd-ae75-f7528c0adcc0",
+      "verion": [1, 0, 0]
+    }
+  ]
+}
